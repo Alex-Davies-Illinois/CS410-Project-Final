@@ -1,0 +1,37 @@
+[
+  {
+    "query_id": "sample_q01",
+    "query": "strong aerial duel success",
+    "position": null,
+    "max_age": null,
+    "league": null
+  },
+  {
+    "query_id": "sample_q02",
+    "query": "dominant in the air",
+    "position": null,
+    "max_age": null,
+    "league": null
+  },
+  {
+    "query_id": "sample_q03",
+    "query": "accurate passing and reliable distribution",
+    "position": "Midfielder",
+    "max_age": null,
+    "league": null
+  },
+  {
+    "query_id": "sample_q04",
+    "query": "creates chances with key passes",
+    "position": null,
+    "max_age": null,
+    "league": null
+  },
+  {
+    "query_id": "sample_q05",
+    "query": "wins defensive challenges on the ground",
+    "position": "Midfielder",
+    "max_age": 22,
+    "league": null
+  }
+]
