@@ -1,2 +1,26 @@
-__pycache__
-**/*.pyc
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw dataset downloads
+data/raw/
+
+# Local model caches
+.cache/
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
