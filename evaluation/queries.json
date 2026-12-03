@@ -1,37 +1,72 @@
 [
   {
-    "query_id": "sample_q01",
+    "query_id": "q01",
+    "query": "accurate passer with reliable distribution",
+    "position": null,
+    "max_age": null,
+    "league": null
+  },
+  {
+    "query_id": "q02",
+    "query": "keeps possession and rarely gives the ball away when passing",
+    "position": null,
+    "max_age": null,
+    "league": null
+  },
+  {
+    "query_id": "q03",
     "query": "strong aerial duel success",
     "position": null,
     "max_age": null,
     "league": null
   },
   {
-    "query_id": "sample_q02",
-    "query": "dominant in the air",
+    "query_id": "q04",
+    "query": "dominant in the air and good at winning headers",
     "position": null,
     "max_age": null,
     "league": null
   },
   {
-    "query_id": "sample_q03",
+    "query_id": "q05",
+    "query": "wins defensive challenges on the ground",
+    "position": null,
+    "max_age": null,
+    "league": null
+  },
+  {
+    "query_id": "q06",
+    "query": "intercepts opposition passes",
+    "position": null,
+    "max_age": null,
+    "league": null
+  },
+  {
+    "query_id": "q10",
+    "query": "gets shots on target",
+    "position": "Forward",
+    "max_age": null,
+    "league": null
+  },
+  {
+    "query_id": "q11",
     "query": "accurate passing and reliable distribution",
     "position": "Midfielder",
-    "max_age": null,
+    "max_age": 23,
     "league": null
   },
   {
-    "query_id": "sample_q04",
-    "query": "creates chances with key passes",
+    "query_id": "q16",
+    "query": "plays through balls",
     "position": null,
     "max_age": null,
-    "league": null
+    "league": "French Ligue 1"
   },
   {
-    "query_id": "sample_q05",
-    "query": "wins defensive challenges on the ground",
-    "position": "Midfielder",
-    "max_age": 22,
-    "league": null
+    "query_id": "q17",
+    "query": "completes crosses",
+    "position": null,
+    "max_age": null,
+    "league": "German Bundesliga"
   }
 ]
