@@ -1,0 +1,21 @@
+query_id,query,method,position,max_age,league,precision_at_5,response_time_ms,returned_count,relevant_count,retrieved_player_ids,data_file
+q01,accurate passer with reliable distribution,tfidf,,,,1.0,1.1421000235714018,5,5,"[""20470"", ""4361"", ""3338"", ""256706"", ""3318""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q02,keeps possession and rarely gives the ball away when passing,tfidf,,,,0.0,1.1938000097870827,5,0,"[""8471"", ""25950"", ""56"", ""7967"", ""77550""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q03,strong aerial duel success,tfidf,,,,1.0,1.1208999785594642,5,5,"[""37726"", ""8272"", ""25589"", ""134502"", ""279545""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q04,dominant in the air and good at winning headers,tfidf,,,,1.0,0.9664000244811177,5,5,"[""37726"", ""8272"", ""25589"", ""134502"", ""279545""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q05,wins defensive challenges on the ground,tfidf,,,,0.2,0.9450000361539423,5,1,"[""270866"", ""37726"", ""8272"", ""25589"", ""134502""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q06,intercepts opposition passes,tfidf,,,,0.4,1.000799995381385,5,2,"[""25572"", ""51689"", ""354552"", ""37732"", ""263092""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q10,gets shots on target,tfidf,Forward,,,1.0,1.1025999556295574,5,5,"[""3327"", ""20478"", ""520774"", ""25673"", ""38436""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q11,accurate passing and reliable distribution,tfidf,Midfielder,23,,1.0,0.8776999893598258,5,5,"[""256706"", ""138577"", ""149053"", ""257750"", ""279734""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q16,plays through balls,tfidf,,,French Ligue 1,1.0,0.9241999941878021,5,5,"[""135913"", ""263802"", ""25714"", ""344744"", ""99453""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q17,completes crosses,tfidf,,,German Bundesliga,1.0,0.8779999916441739,5,5,"[""51132"", ""14885"", ""15194"", ""14989"", ""15487""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q01,accurate passer with reliable distribution,semantic,,,,1.0,6.968499976210296,5,5,"[""20470"", ""4361"", ""265673"", ""41056"", ""3563""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q02,keeps possession and rarely gives the ball away when passing,semantic,,,,0.0,5.403299990575761,5,0,"[""8416"", ""227756"", ""8752"", ""8677"", ""5911""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q03,strong aerial duel success,semantic,,,,1.0,7.052499975543469,5,5,"[""25517"", ""8747"", ""263490"", ""15054"", ""214654""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q04,dominant in the air and good at winning headers,semantic,,,,1.0,6.202200020197779,5,5,"[""22099"", ""86828"", ""4013"", ""3674"", ""15131""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q05,wins defensive challenges on the ground,semantic,,,,0.2,6.541999988257885,5,1,"[""270866"", ""25553"", ""300784"", ""159"", ""9279""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q06,intercepts opposition passes,semantic,,,,1.0,5.023699952289462,5,5,"[""8384"", ""364640"", ""25571"", ""343925"", ""208696""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q10,gets shots on target,semantic,Forward,,,1.0,3.7181000225245953,5,5,"[""20478"", ""3327"", ""520774"", ""3577"", ""25410""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q11,accurate passing and reliable distribution,semantic,Midfielder,23,,1.0,3.5302999895066023,5,5,"[""265673"", ""256706"", ""15317"", ""364644"", ""138577""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q16,plays through balls,semantic,,,French Ligue 1,0.8,5.075399996712804,5,4,"[""29590"", ""25403"", ""25714"", ""280115"", ""331913""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json
+q17,completes crosses,semantic,,,German Bundesliga,1.0,4.296999948564917,5,5,"[""224971"", ""145014"", ""14885"", ""51132"", ""15775""]",C:\Users\atvbe\CS410-Project-Final\data\processed\players.json

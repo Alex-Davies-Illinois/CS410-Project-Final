@@ -1,0 +1,5 @@
+kloppy
+pandas
+scikit-learn
+sentence-transformers
+streamlit

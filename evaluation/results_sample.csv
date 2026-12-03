@@ -1,0 +1,11 @@
+query_id,query,method,position,max_age,league,precision_at_5,response_time_ms,returned_count,relevant_count,retrieved_player_ids,data_file
+sample_q01,strong aerial duel success,tfidf,,,,0.6,0.6291000172495842,5,3,"[""sample_001"", ""sample_007"", ""sample_004"", ""sample_006"", ""sample_002""]",C:\Users\atvbe\CS410-Project-Final\data\examples\players_sample.json
+sample_q02,dominant in the air,tfidf,,,,0.6,0.7049000123515725,3,3,"[""sample_001"", ""sample_007"", ""sample_006""]",C:\Users\atvbe\CS410-Project-Final\data\examples\players_sample.json
+sample_q03,accurate passing and reliable distribution,tfidf,Midfielder,,,0.4,0.6198000046424568,2,2,"[""sample_002"", ""sample_005""]",C:\Users\atvbe\CS410-Project-Final\data\examples\players_sample.json
+sample_q04,creates chances with key passes,tfidf,,,,0.2,0.6834999658167362,1,1,"[""sample_003""]",C:\Users\atvbe\CS410-Project-Final\data\examples\players_sample.json
+sample_q05,wins defensive challenges on the ground,tfidf,Midfielder,22,,0.2,0.6075000273995101,1,1,"[""sample_005""]",C:\Users\atvbe\CS410-Project-Final\data\examples\players_sample.json
+sample_q01,strong aerial duel success,semantic,,,,0.6,5.017400020733476,5,3,"[""sample_006"", ""sample_004"", ""sample_007"", ""sample_001"", ""sample_005""]",C:\Users\atvbe\CS410-Project-Final\data\examples\players_sample.json
+sample_q02,dominant in the air,semantic,,,,0.6,4.5476999948732555,5,3,"[""sample_006"", ""sample_001"", ""sample_007"", ""sample_004"", ""sample_002""]",C:\Users\atvbe\CS410-Project-Final\data\examples\players_sample.json
+sample_q03,accurate passing and reliable distribution,semantic,Midfielder,,,0.4,4.44769999012351,2,2,"[""sample_005"", ""sample_002""]",C:\Users\atvbe\CS410-Project-Final\data\examples\players_sample.json
+sample_q04,creates chances with key passes,semantic,,,,0.2,4.182100004982203,5,1,"[""sample_003"", ""sample_005"", ""sample_001"", ""sample_008"", ""sample_002""]",C:\Users\atvbe\CS410-Project-Final\data\examples\players_sample.json
+sample_q05,wins defensive challenges on the ground,semantic,Midfielder,22,,0.2,4.446399980224669,1,1,"[""sample_005""]",C:\Users\atvbe\CS410-Project-Final\data\examples\players_sample.json
