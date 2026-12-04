@@ -1,42 +1,93 @@
-## Player search
+## User interface
 
-The search code is in src/search.py and reads player records from
-data/processed/players.json.
+The ScoutPhrase user interface is implemented in `app.py`
+using Streamlit. It provides an interactive way to access
+the search functionality without requiring users to interact
+directly with the Python search module.
 
-If a player's profile is empty, the code builds a description from their
-recorded statistics. The displayed profile includes counts, success rates,
-and the number of matches with recorded events.
+### Search controls
 
-Search uses a separate, shorter description containing recorded actions
-and strengths that meet our statistical thresholds. Player names and
-detailed numeric evidence stay out of this search text.
+The interface loads the processed player dataset from
+`data/processed/players.json` using a relative file path.
 
-### Retrieval methods
+Available positions and leagues are dynamically extracted
+from the player records to populate the filter options.
 
-TF-IDF uses scikit-learn's TfidfVectorizer with English stop words and
-both individual words and pairs of consecutive words. It ranks players
-using cosine similarity between the query and their searchable descriptions.
+The search controls are grouped within a Streamlit form
+so that retrieval only occurs when the user submits
+a search.
 
-Semantic search uses the pretrained all-MiniLM-L6-v2 model through
-Sentence Transformers. The model converts queries and player descriptions
-into embeddings, which are compared using cosine similarity.
+Users can provide a natural language query, select a
+retrieval method, and optionally filter by position,
+maximum age, and league.
 
-Both methods use the same searchable descriptions. We do not use a
-generative LLM to write profiles or select players.
+### Search integration
 
-### Filters and results
+The interface imports the shared `search_players` function
+from `src/search.py`.
 
-The shared search_players function accepts method, position, max_age,
-league, top_k, and data_path arguments along with the query.
+The selected retrieval method is converted to either
+`tfidf` or `semantic`, and unused filters are passed as
+`None`.
 
-Position, age, and league filters narrow the candidate players before
-ranking. Age refers to the player's age at the start of the 2017 season.
-Filters are passed separately rather than automatically extracted from
-the query text.
+The interface requests up to five ranked results using
+the following function call:
 
-Each result includes the player record, a display profile, the underlying
-statistics, and a search_score. This score represents text similarity
-rather than the probability that a player has a particular ability.
+```python
+results = search_players(
+    query=query,
+    method="tfidf" if method == "TF-IDF" else "semantic",
+    position=None if position == "Any" else position,
+    max_age=None if max_age == "Any" else max_age,
+    league=None if league == "Any" else league,
+    top_k=5
+)
+```
 
-The model and indexes are cached while the Python process is running
-so they do not need to be rebuilt for every search.
+This separates the presentation layer from the retrieval
+implementation and allows both search methods to use
+the same interface.
+
+### Result presentation
+
+Each returned player is displayed in a separate bordered
+container containing their rank, name, position, age,
+league, similarity score, and profile description.
+
+Supporting statistics are displayed within expandable
+sections to keep the interface organized while allowing
+users to inspect the evidence behind each profile.
+
+Percentage-based statistics are formatted using a helper
+function. Unavailable rates are displayed as N/A rather
+than incorrectly representing them as zero.
+
+The interface also displays attempt counts and the number
+of sampled matches to provide context for the statistics.
+
+### Input validation and feedback
+
+Empty or whitespace-only queries are detected before
+calling the search function.
+
+A loading indicator is displayed while retrieval is
+in progress. If no matching players are returned, the
+interface provides suggestions for modifying the query,
+changing the retrieval method, or adjusting the filters.
+
+The interface explains that similarity scores represent
+text similarity rather than overall player ability and
+that the statistics are based on sampled matches.
+
+### Design considerations
+
+The interface is designed to emphasize simplicity,
+explainability, and ease of use.
+
+Keeping the interface separate from the search implementation
+allows retrieval algorithms to be maintained independently
+without requiring major changes to the user interface.
+
+The application runs locally through Streamlit and does
+not require a separate database, external API key, or
+generative LLM service.
